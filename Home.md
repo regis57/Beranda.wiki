@@ -8,7 +8,7 @@ by day, dark at night. Free, open source (MIT), no account, no subscription.
 
 ![Beranda at night](https://raw.githubusercontent.com/regis57/Beranda/main/docs/screenshots/v0.14.0-display-night.png)
 
-**Current version: 0.16.6 (alpha)**, used every day on a Raspberry Pi 4. See [Status](Status).
+**Current version: 0.16.8 (alpha)**, used every day on a Raspberry Pi 4. See [Status](Status).
 
 | I want to... | Go to |
 |---|---|
@@ -17,6 +17,7 @@ by day, dark at night. Free, open source (MIT), no account, no subscription.
 | talk to it | [Voice control](Voice-control) |
 | change its Wi-Fi | [Settings: Wi-Fi](Settings-box-by-box#wi-fi) |
 | fix something that does not work | [Troubleshooting](Troubleshooting) |
+| know how it is protected, and what to do | [Security](Security) |
 | know what is coming | [Roadmap](Roadmap) |
 | read the code, or help | [Architecture](Architecture) · [Contributing](Contributing) |
 
